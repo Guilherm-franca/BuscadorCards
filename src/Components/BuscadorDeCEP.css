@@ -1,0 +1,116 @@
+.buscador-container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 24px 28px;
+  border-radius: 12px;
+  background: #f4efe7; /* tom claro terroso */
+  box-shadow: 0 8px 20px rgba(101, 67, 33, 0.15);
+  font-family: 'Georgia', serif;
+  color: #5b4636;
+  transition: box-shadow 0.3s ease;
+}
+
+.buscador-container:hover {
+  box-shadow: 0 12px 28px rgba(101, 67, 33, 0.3);
+}
+
+h2 {
+  text-align: center;
+  color: #6b4c3b;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-size: 1.9rem;
+  letter-spacing: 1.2px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 18px;
+  border: 2.5px solid #a67c52;
+  border-radius: 10px;
+  background-color: #fff8f0;
+  color: #5b4636;
+  box-shadow: inset 2px 2px 6px rgba(166, 124, 82, 0.3);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #d9b382;
+  box-shadow: 0 0 8px 2px #d9b382aa;
+  outline: none;
+}
+
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  gap: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 14px 0;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(145deg, #a67c52, #7a5a2a);
+  color: #fff8f0;
+  box-shadow: 0 4px 8px rgba(122, 90, 42, 0.6);
+  transition: background 0.35s ease, box-shadow 0.35s ease, transform 0.15s ease;
+  user-select: none;
+}
+
+button:hover {
+  background: linear-gradient(145deg, #d9b382, #b28a4a);
+  box-shadow: 0 6px 14px rgba(178, 138, 74, 0.8);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(1px);
+  box-shadow: 0 3px 6px rgba(122, 90, 42, 0.5);
+}
+
+button.limpar {
+  background: linear-gradient(145deg, #8b5e3c, #5c3d22);
+  box-shadow: 0 4px 8px rgba(92, 61, 34, 0.6);
+}
+
+button.limpar:hover {
+  background: linear-gradient(145deg, #b07f4a, #7a5a2a);
+  box-shadow: 0 6px 14px rgba(122, 90, 42, 0.8);
+}
+
+.erro {
+  color: #a94442;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 14px;
+  font-size: 1.1rem;
+  text-shadow: 0 1px 1px #f8d7da;
+}
+
+.resultado {
+  background-color: #fff8f0;
+  padding: 20px 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(166, 124, 82, 0.3);
+  color: #5b4636;
+  margin-top: 24px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  font-family: 'Georgia', serif;
+  user-select: text;
+}
+
+.resultado p {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+.resultado p strong {
+  color: #7a5a2a;
+}
