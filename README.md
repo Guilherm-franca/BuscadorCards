@@ -94,30 +94,13 @@ Abra o Console do navegador (F12 → Console) para erros de JavaScript.
 Se a busca do CEP falhar (CORS), teste em produção ou adicione "proxy": "https://viacep.com.br"no package.json.
 Erros de importação: Verifique a estrutura de pastas e caminhos (ex.: ./Components/Header).
 
-⬤
-minha-app-rotas/
-├── public/                 (arquivos estáticos: index.html, favicon)
-├── src/
-│   ├── App.jsx             (rotas principais com React Router)
-│   ├── index.js            (entry point com BrowserRouter)
-│   ├── Components/         (componentes reutilizáveis)
-│   │   ├── Header.jsx      (navegação com links)
-│   │   ├── BuscadorDeCEP.jsx (componente de busca de CEP)
-│   │   ├── BuscadorDeCEP.css
-│   │   ├── ProfileCard.jsx (componente de card de perfil)
-│   │   └── ProfileCard.css
-│   └── Pages/              (páginas renderizadas nas rotas)
-│       ├── BuscadorPage.jsx (renderiza BuscadorDeCEP)
-│       ├── ProfilePage.jsx (renderiza ProfileCard com props)
-│       ├── IdPage.jsx      (rota dinâmica com useParams/useNavigate)
-│       └── NotFoundPage.jsx (página 404)
-├── package.json            (dependências: react, react-router-dom)
-└── README.md               (este arquivo)
-⬤
 
 npm start: Roda em modo desenvolvimento.
+
 npm run build: Gera build de produção.
+
 npm test: Roda de testes (se configurada).
+
 npm run eject: Expõe configurações do Webpack (não recomendado para iniciantes).
 
 ⚠️Atenção!
